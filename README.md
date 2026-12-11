@@ -1,43 +1,32 @@
 <h1 align="center">Hi, I'm Matheus 👋</h1>
 
-<p align="center"> 
+<p align="center">
   🧑‍💻 Support and Implementation Analyst | Computer Engineering student at the State University of Minas Gerais (UEMG)
 </p>
-
-<!--<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Matheusr77&color=yellow" alt="Profile views" />
-</p> -->
 
 ---
 
 ## 🛠️ &nbsp;Technologies and Tools
 
 <div align="center">
-  <img alt="C" height="50" src="https://icongr.am/devicon/c-original.svg?size=128&color=currentColor" />
-  <img alt="C++" height="50" src="https://icongr.am/devicon/cplusplus-original.svg?size=128&color=currentColor" />
-  <img alt="Python" height="50" src="https://icongr.am/devicon/python-original.svg?size=128&color=currentColor" />
-  <img alt="Java" height="50" src="https://icongr.am/devicon/java-original.svg?size=128&color=currentColor" />
-  <img alt="MySQL" height="60" src="https://icongr.am/devicon/mysql-original-wordmark.svg?size=128&color=currentColor" />
-  <img alt="GitHub" height="50" src="https://icongr.am/devicon/github-original.svg?size=128&color=currentColor" />
-  <img alt="Git" height="50" src="https://icongr.am/devicon/git-original.svg?size=128&color=currentColor" />
-  <img src="img/sqlserver.png" alt="SQL Server" width="55" />
+  <img alt="C" title="C" height="50" src="https://cdn.simpleicons.org/c/00599C" />&nbsp;
+  <img alt="C++" title="C++" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />&nbsp;
+  <img alt="Python" title="Python" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />&nbsp;
+  <img alt="Java" title="Java" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />&nbsp;
+  <img alt="MySQL" title="MySQL" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />&nbsp;
+  <img alt="SQL Server" title="SQL Server" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" />&nbsp;
+  <img alt="Git" title="Git" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />&nbsp;
+  <img alt="GitHub" title="GitHub" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
 </div>
-
 
 ---
 
 ## 📊 &nbsp;GitHub Stats
 
-<table>
-  <tr>
-    <td valign="middle" align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Matheusr77&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Matheusr77&layout=compact&langs_count=16&theme=algolia"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img height="170" src="./profile-summary-card-output/default/3-stats.svg" />
+  <img height="170" src="./profile-summary-card-output/default/2-most-commit-language.svg" />
+</div>
 
 ---
 
@@ -46,14 +35,15 @@
 <p align="center">
   <a href="mailto:matheusrib0707@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-   <a href="https://www.linkedin.com/in/matheus-ribeiro-de-oliveira-5a6785269" target="_blank">
+  </a>
+  <a href="https://www.linkedin.com/in/matheus-ribeiro-de-oliveira-5a6785269" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-
+  </a>
 </p>
 
 ---
 
-## 🐍 GitHub Contribution Snake
+## 🐍 &nbsp;GitHub Contribution Snake
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Matheusr77/Matheusr77/output/github-contribution-grid-snake-dark.svg">
